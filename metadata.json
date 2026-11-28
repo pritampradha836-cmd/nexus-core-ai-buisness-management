@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Ops",
+  "description": "Unified business management tracker featuring real-time analytics, expense logging, project management, data science forecasting, AI financial analysis, and a complete 7-section product blueprint with wireframe sketches and build prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
